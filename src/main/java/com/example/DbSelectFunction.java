@@ -17,9 +17,7 @@ public class DbSelectFunction {
         ensurePool();
 
         final String sql =
-            "SELECT department_id, department_name, manager_id, location_id " +
-            "FROM departments " +
-            "FETCH FIRST 10 ROWS ONLY";
+            "select TABLE_NAME from USER_TABLES where rownum < 10";
 
         List<Map<String, Object>> rows = new ArrayList<>();
         try (Connection conn = pds.getConnection();
