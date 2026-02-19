@@ -8,6 +8,6 @@ cmd: com.example.DbSelectFunction::handleRequest
 timeout: 120
 config:
   # 環境変数（まずは動作確認用。本番は Vault or dynamic config を強く推奨）
-  DB_URL: "jdbc:oracle:thin:@//10.0.1.25:1521/ORCLPDB1"
+  DB_URL: "jdbc:oracle:thin:@//10.0.0.64:1521/ORCLPDB1"
   DB_USER: "SGI"
   DB_PASSWORD: "SGI"
