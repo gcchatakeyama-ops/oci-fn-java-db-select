@@ -1,0 +1,13 @@
+schema_version: 20180708
+name: oci-fn-java-db-select
+version: 0.0.1
+runtime: java11
+build_image: fnproject/fn-java-fdk-build:1.0.172
+run_image: fnproject/fn-java-fdk:1.0.172
+cmd: com.example.DbSelectFunction::handleRequest
+timeout: 120
+config:
+  # 環境変数（まずは動作確認用。本番は Vault or dynamic config を強く推奨）
+  DB_URL: "jdbc:oracle:thin:@//10.0.1.25:1521/ORCLPDB1"
+  DB_USER: "SGI"
+  DB_PASSWORD: "SGI"
